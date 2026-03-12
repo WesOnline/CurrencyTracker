@@ -9,17 +9,17 @@
     <Project Path="Gateway/CurrencyTracker.Gateway/CurrencyTracker.Gateway.csproj" />
   </Folder>
   <Folder Name="/Services/" />
-  <Folder Name="/Services/CurrencyTracker.Services.Financial/">
-    <Project Path="Services/CurrencyTracker.Services.Financial/CurrencyTracker.Services.Financial.Api/CurrencyTracker.Services.Financial.Api.csproj" />
-    <Project Path="Services/CurrencyTracker.Services.Financial/CurrencyTracker.Services.Financial.Application/CurrencyTracker.Services.Financial.Application.csproj" />
-    <Project Path="Services/CurrencyTracker.Services.Financial/CurrencyTracker.Services.Financial.Domain/CurrencyTracker.Services.Financial.Domain.csproj" />
-    <Project Path="Services/CurrencyTracker.Services.Financial/CurrencyTracker.Services.Financial.Infrastructure/CurrencyTracker.Services.Financial.Infrastructure.csproj" />
+  <Folder Name="/Services/Financial/">
+    <Project Path="Services/Financial/CurrencyTracker.Services.Financial.Api/CurrencyTracker.Services.Financial.Api.csproj" />
+    <Project Path="Services/Financial/CurrencyTracker.Services.Financial.Application/CurrencyTracker.Services.Financial.Application.csproj" />
+    <Project Path="Services/Financial/CurrencyTracker.Services.Financial.Domain/CurrencyTracker.Services.Financial.Domain.csproj" />
+    <Project Path="Services/Financial/CurrencyTracker.Services.Financial.Infrastructure/CurrencyTracker.Services.Financial.Infrastructure.csproj" />
   </Folder>
-  <Folder Name="/Services/CurrencyTracker.Services.User/">
-    <Project Path="Services/CurrencyTracker.Services.User/CurrencyTracker.Services.User.Api/CurrencyTracker.Services.User.Api.csproj" />
-    <Project Path="Services/CurrencyTracker.Services.User/CurrencyTracker.Services.User.Application/CurrencyTracker.Services.User.Application.csproj" />
-    <Project Path="Services/CurrencyTracker.Services.User/CurrencyTracker.Services.User.Domain/CurrencyTracker.Services.User.Domain.csproj" />
-    <Project Path="Services/CurrencyTracker.Services.User/CurrencyTracker.Services.User.Infrastructure/CurrencyTracker.Services.User.Infrastructure.csproj" />
+  <Folder Name="/Services/User/">
+    <Project Path="Services/User/CurrencyTracker.Services.User.Api/CurrencyTracker.Services.User.Api.csproj" />
+    <Project Path="Services/User/CurrencyTracker.Services.User.Application/CurrencyTracker.Services.User.Application.csproj" />
+    <Project Path="Services/User/CurrencyTracker.Services.User.Domain/CurrencyTracker.Services.User.Domain.csproj" />
+    <Project Path="Services/User/CurrencyTracker.Services.User.Infrastructure/CurrencyTracker.Services.User.Infrastructure.csproj" />
   </Folder>
   <Folder Name="/Shared/">
     <Project Path="Shared/CurrencyTracker.Shared.Abstractions/CurrencyTracker.Shared.Abstractions.csproj" />
