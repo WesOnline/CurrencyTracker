@@ -1,0 +1,6 @@
+@CurrencyTracker.Services.Financial.Api_HostAddress = http://localhost:5091
+
+GET {{CurrencyTracker.Services.Financial.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
